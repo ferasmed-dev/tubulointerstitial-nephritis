@@ -103,7 +103,7 @@ const es = {
     ['Bicarbonato', '22–26 mEq/L'], ['Proteinuria tubular', '< 1 g/día'], ['Latencia NTI aguda', '1 día–2 meses (media 10 días)'],
     ['Prednisona en NTI aguda', '1 mg/kg/día, 1–2 semanas'], ['Litio', '~15 % de tratados con DI nefrogénica'], ['Ácido úrico', '3,5–7,0 mg/dL']],
   schem: { fg: 'FG', aria: 'Esquema de una nefrona y su intersticio', intersticio: 'Intersticio', glomerulo: 'Glomérulo', proximal: 'Túbulo proximal', fanconi: 'Fanconi',
-    asa: 'Rama gruesa del asa', distal: 'Túbulo distal', colector: 'Túbulo colector', aqp: 'acuaporinas 2', papila: 'Papila' },
+    asa: 'Rama gruesa del asa', distal: 'Túbulo distal', colector: 'Túbulo colector', aqp: 'acuaporinas 2', papila: 'Papila', micro: 'Microscopía óptica (esquema)', infiltrado: 'edema e infiltrado con eosinófilos', cilindros: 'cilindros de cadenas ligeras', fibrosis: 'fibrosis y atrofia tubular' },
 };
 
 const en = {
@@ -210,7 +210,7 @@ const en = {
     ['Bicarbonate', '22–26 mEq/L'], ['Tubular proteinuria', '< 1 g/day'], ['Acute TIN latency', '1 day–2 months (mean 10 days)'],
     ['Prednisone in acute TIN', '1 mg/kg/day, 1–2 weeks'], ['Lithium', '~15 % of treated patients develop nephrogenic DI'], ['Uric acid', '3.5–7.0 mg/dL']],
   schem: { fg: 'GFR', aria: 'Diagram of a nephron and its interstitium', intersticio: 'Interstitium', glomerulo: 'Glomerulus', proximal: 'Proximal tubule', fanconi: 'Fanconi',
-    asa: 'Thick ascending limb', distal: 'Distal tubule', colector: 'Collecting duct', aqp: 'aquaporin-2', papila: 'Papilla' },
+    asa: 'Thick ascending limb', distal: 'Distal tubule', colector: 'Collecting duct', aqp: 'aquaporin-2', papila: 'Papilla', micro: 'Light microscopy (schematic)', infiltrado: 'oedema and eosinophil-rich infiltrate', cilindros: 'light-chain casts', fibrosis: 'fibrosis and tubular atrophy' },
 };
 
 export const STR = { es, en };
